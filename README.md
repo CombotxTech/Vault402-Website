@@ -34,8 +34,9 @@ Open [http://localhost:3000](http://localhost:3000)
 - Tailwind CSS
 - TypeScript
 
-## Links
+## 🔗 Links
 
-- NPM Package: [vault402](https://npmjs.com/package/vault402)
-- GitHub: [vault402/vault402](https://github.com/vault402/vault402)
+- NPM: [vault402](https://npmjs.com/package/vault402)
+- Website: [vault402.network](https://vault402.network)
+- GitHub: [CombotxTech/vault402](https://github.com/CombotxTech/vault402)
 - Protocol: Solana Mainnet-beta + USDC

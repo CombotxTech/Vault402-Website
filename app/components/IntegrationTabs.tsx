@@ -84,12 +84,12 @@ export default function IntegrationTabs() {
               <div className="text-xs text-brand-grey/60 dark:text-brand-grey/70 space-y-2">
                 <p>Or have your agent read the installation guide:</p>
                 <a
-                  href="https://github.com/vault402/vault402/blob/main/install.md"
+                  href="https://github.com/CombotxTech/vault402/blob/main/install.md"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="text-brand-red hover:underline block truncate"
                 >
-                  → github.com/vault402/vault402/blob/main/install.md
+                  → github.com/CombotxTech/vault402/blob/main/install.md
                 </a>
               </div>
             </div>

@@ -202,7 +202,7 @@ const data = await agentFetch(url, wallet);
           </h2>
           <div className="flex flex-wrap gap-4">
             <a
-              href="https://github.com/vault402/vault402"
+              href="https://github.com/CombotxTech/vault402"
               target="_blank"
               rel="noopener noreferrer"
               className="px-6 py-3 bg-brand-white dark:bg-black text-brand-grey dark:text-brand-white rounded-full hover:bg-brand-red hover:text-white transition-all"
