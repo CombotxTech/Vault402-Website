@@ -4,7 +4,7 @@ import React, { useState } from "react";
 
 export default function CopyContract() {
   const [copied, setCopied] = useState(false);
-  const CA = "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v"; // USDC Mint (Mainnet)
+  const CA = "3j2uhw3mp62PmaBR4hqrq43t1eFHadxFYuwkUmLJpump"; // $X402 Token
 
   const handleCopy = () => {
     navigator.clipboard.writeText(CA);
@@ -18,7 +18,7 @@ export default function CopyContract() {
       className="flex items-center gap-2 group cursor-pointer"
     >
       <span className="text-[10px] uppercase tracking-widest text-brand-white dark:text-black group-hover:text-brand-red transition-colors font-bold">
-        {copied ? "Copied!" : "CA: EPjF...Dtv1"}
+        {copied ? "Copied!" : "CA: 3j2u...pump"}
       </span>
       {!copied && (
         <svg
